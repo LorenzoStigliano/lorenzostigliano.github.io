@@ -17,3 +17,43 @@
     justify-content: center;
   }
 }
+
+.pubs {
+  list-style: none;
+  padding-left: 0;
+}
+.pubs li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.pub-thumb {
+  flex: 0 0 140px;
+  width: 140px;
+  aspect-ratio: 3 / 2;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 4px;
+  display: block;
+}
+.pub-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.pub-thumb-empty {
+  border-style: dashed;
+}
+
+@media (max-width: 480px) {
+  .pubs li {
+    flex-direction: column;
+  }
+  .pub-thumb {
+    flex-basis: auto;
+    width: 200px;
+  }
+}
